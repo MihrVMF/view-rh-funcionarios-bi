@@ -1,4 +1,4 @@
-# Projeto RH — Acompanhamento de Funcionários
+# Projeto RH: Acompanhamento de Funcionários
 
 Painel de Power BI para acompanhamento de indicadores de Recursos
 Humanos de uma empresa com atuação nacional.
@@ -10,8 +10,8 @@ Humanos de uma empresa com atuação nacional.
 ## O Problema
 
 O RH acompanhava admissões, desligamentos, absenteísmo e turnover por
-relatório mensal manual. Isso significava que qualquer problema — uma
-área com rotatividade alta, por exemplo — só aparecia depois que o
+relatório mensal manual. Isso significava que qualquer problema, uma
+área com rotatividade alta, por exemplo, só aparecia depois que o
 mês já tinha fechado, sem espaço pra correção a tempo.
 
 ## A Solução
@@ -31,7 +31,7 @@ não só no fechamento.
 ## Resultado
 
 A liderança passou a enxergar rotatividade e absenteísmo em tempo
-real, em vez de descobrir só no relatório de fim de mês — o que deu
+real, em vez de descobrir só no relatório de fim de mês, o que deu
 espaço pra agir antes do problema virar tendência. As reuniões de
 gestão de pessoas passaram a rodar em cima do dashboard, não de
 planilha solta.
