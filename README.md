@@ -54,7 +54,7 @@ planilha solta.
 
 ## Imagens
 
-*(prints do dashboard em breve)*
+![Acompanhamento de RH: gênero, salário por filial e por departamento](imagens/acompanhamento-funcionarios.png)
 
 ## Como Reproduzir
 
